@@ -1,0 +1,17 @@
+/* [project]/app/components/main-header/main-header-background.module.css [app-client] (css) */
+.main-header-background-module__IMs9uW__header-background {
+  z-index: -1;
+  width: 100%;
+  height: 320px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.main-header-background-module__IMs9uW__header-background svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*# sourceMappingURL=app_components_main-header_main-header-background_module_css_1igg3k2-ikub5._.single.css.map*/
