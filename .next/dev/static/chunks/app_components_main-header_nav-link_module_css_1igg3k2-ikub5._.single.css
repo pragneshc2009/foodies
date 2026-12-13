@@ -1,0 +1,25 @@
+/* [project]/app/components/main-header/nav-link.module.css [app-client] (css) */
+.nav-link-module__WwR4VW__active {
+  -webkit-text-fill-color: transparent;
+  background: linear-gradient(90deg, #ff8a05, #f9b331);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.nav-link-module__WwR4VW__link {
+  color: #ddd6cb;
+  border-radius: .5rem;
+  padding: .5rem 1rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-link-module__WwR4VW__link:hover, .nav-link-module__WwR4VW__link:active {
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 18px #f8be2acc;
+  background: linear-gradient(90deg, #ff8a05, #f9b331);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/*# sourceMappingURL=app_components_main-header_nav-link_module_css_1igg3k2-ikub5._.single.css.map*/

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///Users/pragneshchauhan/Desktop/Pragnesh/Study/Nextjs/foodies/app/components/main-header/nav-link.js"],"sourcesContent":["'use client';\nimport Link from \"next/link\";\nimport { usePathname } from \"next/navigation\";\nimport classes from \"./nav-link.module.css\";\n\nexport default function NavLink({ href, children }) {\n    const pathname = usePathname(); // This is a custom hook that returns the current pathname\n\n    return (\n        <Link href={href} \n        className={pathname.startsWith(href) ? `${classes.link} ${classes.active}` : `${classes.link}`}>\n            {children}\n        </Link>\n    );\n}"],"names":["NavLink","href","children","pathname","className","startsWith","link","active"],"mappings":";;;;;AACA;AACA;AACA;AAHA;;;;;AAKe,SAASA,QAAQ,EAAEC,IAAI,EAAEC,QAAQ,EAAE;IAC9C,MAAMC,WAAW,IAAA,iJAAW,KAAI,0DAA0D;IAE1F,qBACI,8OAAC,uKAAI;QAACF,MAAMA;QACZG,WAAWD,SAASE,UAAU,CAACJ,QAAQ,GAAG,yKAAO,CAACK,IAAI,CAAC,CAAC,EAAE,yKAAO,CAACC,MAAM,EAAE,GAAG,GAAG,yKAAO,CAACD,IAAI,EAAE;kBACzFJ;;;;;;AAGb"}},
+    {"offset": {"line": 74, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/components/main-header/nav-link.module.css [app-ssr] (css module)"],"sourcesContent":["__turbopack_context__.v({\n  \"active\": \"nav-link-module__WwR4VW__active\",\n  \"link\": \"nav-link-module__WwR4VW__link\",\n});\n"],"names":[],"mappings":"AAAA;AACA;AACA;AACA"}}]
+}

@@ -1,8 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
+import { Suspense } from "react";
 
 import logoImg from "../../../assets/logo.png";
 import styles from "./main-header.module.css";
+import NavLink from "./nav-link";
 import MainHeaderBackground from "./main-header-background";
 
 export default function MainHeader() {
@@ -17,14 +19,14 @@ export default function MainHeader() {
                 <nav className={styles.nav}>
                     <ul>
                         <li>
-                            <Link href="/meals" className={styles.link}>
-                                Browse Meals
-                            </Link>
+                            <Suspense fallback={null}>
+                                <NavLink href="/meals">Browse Meals</NavLink>
+                            </Suspense>
                         </li>
                         <li>
-                            <Link href="/community" className={styles.link}>
-                                Foodies Community
-                            </Link>
+                            <Suspense fallback={null}>
+                                <NavLink href="/community">Foodies Community</NavLink>
+                            </Suspense>
                         </li>
                     </ul>
                 </nav>

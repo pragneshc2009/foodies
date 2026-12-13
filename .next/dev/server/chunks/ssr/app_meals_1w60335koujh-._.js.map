@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/pragneshchauhan/Desktop/Pragnesh/Study/Nextjs/foodies/app/meals/loading.js"],"sourcesContent":["import styles from './loading.module.css';\n\nexport default function MealsLoadingPage() {\n  return <p className={styles.loading}>Fetching delicious meals...</p>;\n}"],"names":["MealsLoadingPage","className","loading"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACtB,qBAAO,8OAAC;QAAEC,WAAW,8IAAM,CAACC,OAAO;kBAAE;;;;;;AACvC"}},
+    {"offset": {"line": 29, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/meals/loading.module.css [app-rsc] (css module)"],"sourcesContent":["__turbopack_context__.v({\n  \"loading\": \"loading-module__TnFi1W__loading\",\n});\n"],"names":[],"mappings":"AAAA;AACA;AACA"}}]
+}

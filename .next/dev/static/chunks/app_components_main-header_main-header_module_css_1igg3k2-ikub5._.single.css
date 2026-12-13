@@ -21,37 +21,6 @@
   display: flex;
 }
 
-.main-header-module__kxA1FW__nav a {
-  color: #ddd6cb;
-  border-radius: .5rem;
-  padding: .5rem 1rem;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-.main-header-module__kxA1FW__nav a:hover, .main-header-module__kxA1FW__nav a:active {
-  -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 18px #f8be2acc;
-  background: linear-gradient(90deg, #ff8a05, #f9b331);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-.main-header-module__kxA1FW__active {
-  -webkit-text-fill-color: transparent;
-  background: linear-gradient(90deg, #ff8a05, #f9b331);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-.main-header-module__kxA1FW__link {
-  color: #ddd6cb;
-  border-radius: .5rem;
-  padding: .5rem 1rem;
-  font-weight: bold;
-  text-decoration: none;
-}
-
 .main-header-module__kxA1FW__logo {
   color: #ddd6cb;
   letter-spacing: .15rem;

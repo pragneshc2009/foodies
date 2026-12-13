@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/pragneshchauhan/Desktop/Pragnesh/Study/Nextjs/foodies/app/meals/error.js"],"sourcesContent":["'use client';\n\nexport default function Error() {\n  return (\n    <main className=\"error\">\n      <h1>An error occurred!</h1>\n      <p>Failed to fetch meals.</p>\n    </main>\n  );\n}"],"names":["Error","className"],"mappings":";;;;;AAAA;;AAEe,SAASA;IACtB,qBACE,8OAAC;QAAKC,WAAU;;0BACd,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGT"}}]
+}

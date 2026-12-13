@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 19, "column": 0}, "map": {"version":3,"sources":["file:///Users/pragneshchauhan/Desktop/Pragnesh/Study/Nextjs/foodies/app/icon.png.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 1024, height: 1024 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,gIAAG;IAAEC,OAAO;IAAMC,QAAQ;AAAK"}},
+    {"offset": {"line": 34, "column": 0}, "map": {"version":3,"sources":["file:///Users/pragneshchauhan/Desktop/Pragnesh/Study/Nextjs/foodies/app/meals/[mealSlug]/page.js"],"sourcesContent":["export default async function MealDetailsPage() {\n\n  return (\n    <>\n      <header className=\"header\">\n        <h1>Meal Details</h1>\n      </header>\n      <main>\n        <p>Meal details will be displayed here.</p>\n      </main>\n    </>);\n}"],"names":["MealDetailsPage","className"],"mappings":";;;;;;AAAe,eAAeA;IAE5B,qBACE;;0BACE,8OAAC;gBAAOC,WAAU;0BAChB,cAAA,8OAAC;8BAAG;;;;;;;;;;;0BAEN,8OAAC;0BACC,cAAA,8OAAC;8BAAE;;;;;;;;;;;;;;;;;AAGX"}}]
+}

@@ -1,0 +1,56 @@
+/* [project]/app/meals/page.module.css [app-client] (css) */
+.page-module__vM3LKW__header {
+  color: #ddd6cb;
+  gap: 3rem;
+  width: 90%;
+  max-width: 75rem;
+  margin: 3rem auto 5rem;
+  font-size: 1.5rem;
+}
+
+.page-module__vM3LKW__header h1 {
+  font-family: Montserrat, sans-serif;
+}
+
+.page-module__vM3LKW__highlight {
+  -webkit-text-fill-color: transparent;
+  background: linear-gradient(90deg, #f9572a, #ff8a05);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.page-module__vM3LKW__header p {
+  margin: 0;
+}
+
+.page-module__vM3LKW__cta a {
+  color: #fff;
+  background: linear-gradient(90deg, #f9572a, #ff9b05);
+  border-radius: .5rem;
+  margin-top: 1rem;
+  padding: .5rem 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+
+@keyframes page-module__vM3LKW__loading {
+  0% {
+    color: #e9e9e9;
+  }
+
+  50% {
+    color: #b89b84;
+  }
+
+  100% {
+    color: #e9e9e9;
+  }
+}
+
+.page-module__vM3LKW__loading {
+  text-align: center;
+  animation: 1.2s ease-in-out infinite page-module__vM3LKW__loading;
+}
+
+/*# sourceMappingURL=app_meals_page_module_css_1igg3k2-ikub5._.single.css.map*/

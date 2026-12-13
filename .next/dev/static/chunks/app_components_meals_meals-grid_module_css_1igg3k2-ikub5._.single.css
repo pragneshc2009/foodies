@@ -1,0 +1,13 @@
+/* [project]/app/components/meals/meals-grid.module.css [app-client] (css) */
+.meals-grid-module__E7K-aq__meals {
+  grid-gap: 5rem;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  width: 90%;
+  max-width: 90rem;
+  margin: 2rem auto;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+
+/*# sourceMappingURL=app_components_meals_meals-grid_module_css_1igg3k2-ikub5._.single.css.map*/

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/pragneshchauhan/Desktop/Pragnesh/Study/Nextjs/foodies/app/meals/error.js"],"sourcesContent":["export default function ErrorPage() {\n    return\n    <main className=\"error\">\n        <h1>An error occurred!</h1>\n        <p>Failed to fetch meals.</p>\n    </main>\n}"],"names":["ErrorPage"],"mappings":";;;;;;AAAe,SAASA;IACpB;;;AAKJ"}}]
+}

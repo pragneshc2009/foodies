@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,58803,e=>{"use strict";var r=e.i(43476);e.s(["default",0,function(){return(0,r.jsxs)("main",{className:"error",children:[(0,r.jsx)("h1",{children:"An error occurred!"}),(0,r.jsx)("p",{children:"Failed to fetch meals."})]})}])}]);

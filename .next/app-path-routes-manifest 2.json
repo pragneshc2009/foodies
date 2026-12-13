@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/community/page": "/community",
+  "/icon.png/route": "/icon.png",
+  "/meals/[mealSlug]/page": "/meals/[mealSlug]",
+  "/meals/page": "/meals",
+  "/meals/share/page": "/meals/share",
+  "/page": "/"
+}
